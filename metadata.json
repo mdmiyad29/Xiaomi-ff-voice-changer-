@@ -1,0 +1,6 @@
+{
+  "name": "Turbo Voice",
+  "description": "Floating Game Turbo sidebar and real-time voice changer overlay with live pitch, EQ tone, presets, and audio level meter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

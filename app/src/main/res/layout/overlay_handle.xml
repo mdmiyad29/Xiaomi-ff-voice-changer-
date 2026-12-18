@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/handleRoot"
+    android:layout_width="48dp"
+    android:layout_height="112dp"
+    android:contentDescription="@string/cd_edge_handle">
+
+    <FrameLayout
+        android:layout_width="16dp"
+        android:layout_height="104dp"
+        android:layout_gravity="start|center_vertical"
+        android:background="@drawable/bg_overlay_handle">
+
+        <View
+            android:layout_width="4dp"
+            android:layout_height="38dp"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_handle_grip" />
+    </FrameLayout>
+</FrameLayout>
